@@ -19,7 +19,21 @@ Ngrok tunnel started at https://c901-107-184-56-99.ngrok-free.app
 
 # Test plan: tests/disclosure-navigation
 
+## Summary
+
+- voiceover-test.yml + safari
+  - Unequal responses between all 5 runs: 25.33%
+- voiceover-test.yml + chrome
+  - Unequal responses between all 5 runs: 28.00%
+- voiceover-test.yml + firefox
+  - Unequal responses between all 5 runs: 25.33%
+
 ## voiceover-test.yml / firefox.
+
+#### Stats
+
+- Total Rows: 75
+- Percentage Unequal: 25.33%
 
 ### TestId 3
 
@@ -702,12 +716,12 @@ You are currently on a region.
   ]
 ```
 
+## voiceover-test.yml / safari.
+
 #### Stats
 
 - Total Rows: 75
 - Percentage Unequal: 25.33%
-
-## voiceover-test.yml / safari.
 
 ### TestId 3
 
@@ -1400,12 +1414,12 @@ You are currently on a region.
   ]
 ```
 
+## voiceover-test.yml / chrome.
+
 #### Stats
 
 - Total Rows: 75
-- Percentage Unequal: 25.33%
-
-## voiceover-test.yml / chrome.
+- Percentage Unequal: 28.00%
 
 ### TestId 3
 
@@ -2148,17 +2162,3 @@ You are currently on a region.
 +   "",
   ]
 ```
-
-#### Stats
-
-- Total Rows: 75
-- Percentage Unequal: 28.00%
-
-## Summary
-
-voiceover-test.yml + safari
-Unequal responses between all 5 runs: 25.33%
-voiceover-test.yml + chrome
-Unequal responses between all 5 runs: 28.00%
-voiceover-test.yml + firefox
-Unequal responses between all 5 runs: 25.33%
